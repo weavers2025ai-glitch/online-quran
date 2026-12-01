@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Female Quran Academy — Validation Exercise</title>
+  <meta name="description" content="Validation exercise for premium responsive Female Quran Academy design patterns.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#main">Female Quran Academy</a>
+    <nav aria-label="Primary">
+      <a href="#courses">Courses</a>
+      <a href="#admin">Admin</a>
+      <a href="#enquiry">Enquiry</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Validation exercise</p>
+        <h1 id="hero-title">Quran learning with calm, qualified guidance</h1>
+        <p>Premium layout, readable typography and responsive structure for the academy design system.</p>
+        <a class="button" href="#enquiry">Start an enquiry</a>
+      </div>
+      <figure class="hero-visual" role="img" aria-label="Warm study scene placeholder for approved academy photography">
+        <span>Approved photography slot</span>
+      </figure>
+    </section>
+    <section id="courses" aria-labelledby="courses-title">
+      <h2 id="courses-title">Course cards</h2>
+      <div class="cards">
+        <article class="card"><h3>Qaida Foundations</h3><p>Structured beginner pathway.</p><button type="button">View course</button></article>
+        <article class="card"><h3>Tajweed Mastery</h3><p>Guided recitation improvement.</p><button type="button">View course</button></article>
+        <article class="card"><h3>Hifz Support</h3><p>Memorization with progress tracking.</p><button type="button">View course</button></article>
+      </div>
+    </section>
+    <section id="admin" aria-labelledby="admin-title">
+      <h2 id="admin-title">Admin CRUD pattern</h2>
+      <table>
+        <caption>Student management validation table</caption>
+        <thead><tr><th scope="col">Student</th><th scope="col">Course</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+        <tbody><tr><td>Test Student</td><td>Qaida Foundations</td><td>Active</td><td><button type="button">Edit</button></td></tr></tbody>
+      </table>
+    </section>
+    <section id="enquiry" aria-labelledby="enquiry-title">
+      <h2 id="enquiry-title">Enquiry form</h2>
+      <form>
+        <label for="parent-name">Parent name</label>
+        <input id="parent-name" name="parent-name" autocomplete="name" required>
+        <label for="course-select">Course</label>
+        <select id="course-select" name="course-select"><option>Qaida Foundations</option></select>
+        <button type="submit">Submit enquiry</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>Validation fixture only — not production content.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
