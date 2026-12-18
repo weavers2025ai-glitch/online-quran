@@ -4,5 +4,6 @@ Disallow: /admin
 Disallow: /student
 Disallow: /teacher
 Disallow: /api
+Disallow: /login
 
-Sitemap: http://localhost:3000/sitemap.xml
+Sitemap: https://weavers2025ai-glitch.github.io/online-quran/sitemap.xml
